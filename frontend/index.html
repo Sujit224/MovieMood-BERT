@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>BERT Movie Sentiment Classifier</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-container">
+    <div class="card">
+      <h1>Movie Sentiment Classifier</h1>
+
+      <p class="subtitle">
+        Enter a movie review and let your fine-tuned BERT model predict the sentiment.
+      </p>
+
+      <textarea
+        id="reviewInput"
+        placeholder="Example: The movie was beautifully written, emotional, and the acting was amazing..."
+      ></textarea>
+
+      <button id="predictBtn">
+        Predict Sentiment
+      </button>
+
+      <div id="loader" class="loader hidden"></div>
+
+      <div id="resultBox" class="result-box hidden">
+        <p class="result-label">Prediction</p>
+        <h2 id="sentimentText"></h2>
+        <p id="confidenceText"></p>
+      </div>
+
+      <p id="errorText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
