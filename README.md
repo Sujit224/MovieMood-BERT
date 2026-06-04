@@ -1,4 +1,4 @@
-# 🎬 MovieMood-BERT: Movie Review Sentiment Classifier
+#  MovieMood-BERT
 
 MovieMood-BERT is a modern, responsive web application that utilizes a fine-tuned **BERT (Bidirectional Encoder Representations from Transformers)** model to predict the sentiment of movie reviews. 
 
@@ -6,7 +6,7 @@ The project features a lightweight, high-performance **FastAPI** backend that ru
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **BERT-powered Inference:** Uses a custom fine-tuned BERT model (trained on the IMDB dataset) to classify movie reviews into **Positive** or **Negative** sentiments.
 - **Modern UI Design:** Elegant dark-mode user interface featuring glassmorphic cards, smooth transitions, responsive layouts, and visual indicators.
@@ -15,7 +15,7 @@ The project features a lightweight, high-performance **FastAPI** backend that ru
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Framework:** FastAPI (Python)
@@ -52,7 +52,7 @@ MovieMood-BERT/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### Prerequisite: Model Files
 The fine-tuned BERT model files should be located in the `backend/imdb_bert/` directory. Ensure you place the following files there:
