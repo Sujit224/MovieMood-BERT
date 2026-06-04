@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Model checkpoints and weights (large files)
+backend/imdb_bert/model.safetensors
+backend/imdb_bert/training_args.bin
+# Alternatively, ignore the entire model folder to keep the repo clean
+# backend/imdb_bert/
+
+# OS files
+.DS_Store
+Thumbs.db
